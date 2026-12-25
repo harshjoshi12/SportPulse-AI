@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard | SportPulse AI</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/dashboard.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.6/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <div class="app-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-icon">SP</div>
+        <div class="brand-text"><h2>SportPulse AI</h2><span>Cricket Analytics</span></div>
+      </div>
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="dashboard.html" class="nav-link active">Dashboard</a>
+        <a href="players.html" class="nav-link">Player Analytics</a>
+        <a href="comparison.html" class="nav-link">Player Comparison</a>
+        <a href="predictions.html" class="nav-link">ML Predictions</a>
+        <a href="teams.html" class="nav-link">Team Analytics</a>
+        <a href="insights.html" class="nav-link">AI Insights</a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <div class="page-header">
+        <div>
+          <h1>Analytics Dashboard</h1>
+          <p>Live overview of players, matches, and team performance from SQLite</p>
+        </div>
+        <button class="mobile-toggle" id="mobileToggle">Menu</button>
+      </div>
+
+      <section class="kpi-grid">
+        <div class="kpi-card">
+          <div class="kpi-label">Total Players Analyzed</div>
+          <div class="kpi-value" id="kpiPlayers">--</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Total Matches Analyzed</div>
+          <div class="kpi-value" id="kpiMatches">--</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Best Batting Average</div>
+          <div class="kpi-value" id="kpiBestAvg">--</div>
+          <div class="kpi-sub" id="kpiBestAvgPlayer">--</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Highest Strike Rate</div>
+          <div class="kpi-value" id="kpiBestSR">--</div>
+          <div class="kpi-sub" id="kpiBestSRPlayer">--</div>
+        </div>
+      </section>
+
+      <section class="charts-grid">
+        <div class="card">
+          <h3 class="card-title">Recent Match Scoring Trends</h3>
+          <div class="chart-container"><canvas id="trendsChart"></canvas></div>
+        </div>
+        <div class="card">
+          <h3 class="card-title">Team Win Rate Comparison (%)</h3>
+          <div class="chart-container"><canvas id="teamChart"></canvas></div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h3 class="card-title">Top-Performing Players (by Impact Score)</h3>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Player</th>
+                <th>Team</th>
+                <th>Role</th>
+                <th>Bat Avg</th>
+                <th>Strike Rate</th>
+                <th>Wickets</th>
+                <th>Cluster</th>
+                <th>Impact</th>
+              </tr>
+            </thead>
+            <tbody id="topPlayersBody">
+              <tr><td colspan="8" class="loading-state">Loading dashboard data...</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/app.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

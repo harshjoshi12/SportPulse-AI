@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Player Analytics | SportPulse AI</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/dashboard.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.6/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <div class="app-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-icon">SP</div>
+        <div class="brand-text"><h2>SportPulse AI</h2><span>Cricket Analytics</span></div>
+      </div>
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="dashboard.html" class="nav-link">Dashboard</a>
+        <a href="players.html" class="nav-link active">Player Analytics</a>
+        <a href="comparison.html" class="nav-link">Player Comparison</a>
+        <a href="predictions.html" class="nav-link">ML Predictions</a>
+        <a href="teams.html" class="nav-link">Team Analytics</a>
+        <a href="insights.html" class="nav-link">AI Insights</a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <div class="page-header">
+        <div>
+          <h1>Player Analytics</h1>
+          <p>Search, filter, and inspect detailed player profiles, trends, strengths &amp; weaknesses</p>
+        </div>
+        <button class="mobile-toggle" id="mobileToggle">Menu</button>
+      </div>
+
+      <div class="filters-bar">
+        <input type="text" id="searchInput" placeholder="Search player name..." />
+        <select id="teamFilter"><option value="">All Teams</option></select>
+        <select id="roleFilter">
+          <option value="All">All Roles</option>
+          <option value="Batsman">Batsman</option>
+          <option value="Bowler">Bowler</option>
+          <option value="All-Rounder">All-Rounder</option>
+          <option value="Wicketkeeper">Wicketkeeper</option>
+        </select>
+      </div>
+
+      <div class="charts-grid">
+        <div class="card">
+          <h3 class="card-title">Players Directory</h3>
+          <div class="table-wrapper" style="max-height: 460px; overflow-y: auto;">
+            <table>
+              <thead>
+                <tr><th>Name</th><th>Team</th><th>Role</th><th>Avg</th><th>SR</th><th>Wkts</th></tr>
+              </thead>
+              <tbody id="playersTableBody">
+                <tr><td colspan="6" class="loading-state">Loading players...</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card" id="playerProfileCard">
+          <h3 class="card-title" id="profileName">Select a player to view profile</h3>
+          <div id="profileContent" class="empty-state">Click any player row on the left to inspect batting/bowling stats, recent form, and strengths/weaknesses.</div>
+          <div class="chart-container" style="margin-top: 1rem; display: none;" id="profileChartWrap">
+            <canvas id="playerTrendChart"></canvas>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/app.js"></script>
+  <script src="js/players.js"></script>
+</body>
+</html>

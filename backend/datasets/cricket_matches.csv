@@ -1,0 +1,181 @@
+match_id,match_date,match_format,venue,team1_short,team2_short,toss_winner_short,toss_decision,winner_short,team1_score,team2_score,margin,data_source
+1,2022-01-23,ODI,"Eden Gardens, Kolkata",AUS,IND,AUS,bat,IND,243,324,81 runs,Cricsheet-Aligned Sample
+2,2022-01-31,T20,Sydney Cricket Ground,AUS,BAN,AUS,bat,AUS,205,181,3 wickets,Cricsheet-Aligned Sample
+3,2022-02-08,T20,Melbourne Cricket Ground,AUS,SA,AUS,field,AUS,179,161,18 runs,Cricsheet-Aligned Sample
+4,2022-02-16,ODI,Melbourne Cricket Ground,SA,WI,SA,field,WI,325,352,27 runs,Cricsheet-Aligned Sample
+5,2022-02-24,T20,"Narendra Modi Stadium, Ahmedabad",PAK,NZ,PAK,bat,PAK,171,131,40 runs,Cricsheet-Aligned Sample
+6,2022-03-04,T20,"Narendra Modi Stadium, Ahmedabad",SL,AUS,AUS,bat,SL,201,195,6 runs,Cricsheet-Aligned Sample
+7,2022-03-12,T20,Sydney Cricket Ground,WI,BAN,WI,field,WI,181,177,7 wickets,Cricsheet-Aligned Sample
+8,2022-03-20,ODI,"Wankhede Stadium, Mumbai",AFG,PAK,AFG,bat,AFG,314,302,12 runs,Cricsheet-Aligned Sample
+9,2022-03-28,ODI,"Wankhede Stadium, Mumbai",NZ,AUS,AUS,field,NZ,294,285,2 wickets,Cricsheet-Aligned Sample
+10,2022-04-05,T20,"Narendra Modi Stadium, Ahmedabad",WI,PAK,WI,field,WI,183,168,15 runs,Cricsheet-Aligned Sample
+11,2022-04-13,T20,"Eden Gardens, Kolkata",AUS,ENG,AUS,field,AUS,213,201,12 runs,Cricsheet-Aligned Sample
+12,2022-04-21,Test,"Eden Gardens, Kolkata",SL,NZ,NZ,bat,SL,375,357,18 runs,Cricsheet-Aligned Sample
+13,2022-04-29,ODI,Sydney Cricket Ground,SA,IND,IND,bat,IND,307,320,6 wickets,Cricsheet-Aligned Sample
+14,2022-05-07,T20,Dubai International Stadium,SA,PAK,PAK,field,PAK,137,183,4 wickets,Cricsheet-Aligned Sample
+15,2022-05-15,T20,"Newlands, Cape Town",ENG,NZ,NZ,field,ENG,180,92,88 runs,Cricsheet-Aligned Sample
+16,2022-05-23,Test,"Lord's, London",PAK,SA,SA,bat,SA,338,361,23 runs,Cricsheet-Aligned Sample
+17,2022-05-31,T20,"Lord's, London",IND,AUS,AUS,bat,IND,193,172,21 runs,Cricsheet-Aligned Sample
+18,2022-06-08,ODI,Dubai International Stadium,SL,AFG,AFG,bat,AFG,291,295,4 runs,Cricsheet-Aligned Sample
+19,2022-06-16,ODI,"Narendra Modi Stadium, Ahmedabad",AUS,BAN,AUS,field,BAN,247,295,48 runs,Cricsheet-Aligned Sample
+20,2022-06-24,T20,"Newlands, Cape Town",SL,ENG,SL,bat,ENG,128,167,7 wickets,Cricsheet-Aligned Sample
+21,2022-07-02,ODI,"Lord's, London",NZ,BAN,BAN,bat,BAN,261,287,4 wickets,Cricsheet-Aligned Sample
+22,2022-07-10,Test,"Narendra Modi Stadium, Ahmedabad",BAN,AFG,AFG,bat,AFG,269,375,106 runs,Cricsheet-Aligned Sample
+23,2022-07-18,ODI,"Newlands, Cape Town",AUS,PAK,AUS,bat,AUS,288,244,44 runs,Cricsheet-Aligned Sample
+24,2022-07-26,T20,Dubai International Stadium,SA,AUS,SA,bat,AUS,225,246,21 runs,Cricsheet-Aligned Sample
+25,2022-08-03,Test,"Lord's, London",ENG,WI,WI,field,WI,337,379,6 wickets,Cricsheet-Aligned Sample
+26,2022-08-11,ODI,"Eden Gardens, Kolkata",SA,BAN,BAN,field,BAN,266,300,5 wickets,Cricsheet-Aligned Sample
+27,2022-08-19,ODI,Dubai International Stadium,PAK,WI,PAK,bat,PAK,273,271,6 wickets,Cricsheet-Aligned Sample
+28,2022-08-27,T20,"Eden Gardens, Kolkata",SA,AUS,SA,bat,AUS,159,225,6 wickets,Cricsheet-Aligned Sample
+29,2022-09-04,T20,Melbourne Cricket Ground,AUS,IND,IND,bat,AUS,222,123,4 wickets,Cricsheet-Aligned Sample
+30,2022-09-12,T20,Dubai International Stadium,BAN,SA,BAN,bat,BAN,206,162,44 runs,Cricsheet-Aligned Sample
+31,2022-09-20,T20,Dubai International Stadium,AFG,WI,WI,bat,AFG,207,202,5 runs,Cricsheet-Aligned Sample
+32,2022-09-28,ODI,"Narendra Modi Stadium, Ahmedabad",AUS,AFG,AFG,field,AUS,320,240,7 wickets,Cricsheet-Aligned Sample
+33,2022-10-06,ODI,"Wankhede Stadium, Mumbai",WI,IND,WI,field,WI,350,235,115 runs,Cricsheet-Aligned Sample
+34,2022-10-14,T20,"Eden Gardens, Kolkata",PAK,AUS,AUS,bat,PAK,210,190,6 wickets,Cricsheet-Aligned Sample
+35,2022-10-22,T20,"Eden Gardens, Kolkata",SL,ENG,SL,field,ENG,148,232,84 runs,Cricsheet-Aligned Sample
+36,2022-10-30,T20,Melbourne Cricket Ground,BAN,AUS,BAN,bat,AUS,148,166,18 runs,Cricsheet-Aligned Sample
+37,2022-11-07,T20,"Eden Gardens, Kolkata",ENG,SL,SL,bat,SL,165,170,5 runs,Cricsheet-Aligned Sample
+38,2022-11-15,T20,Sydney Cricket Ground,ENG,SL,SL,field,ENG,196,90,2 wickets,Cricsheet-Aligned Sample
+39,2022-11-23,ODI,Dubai International Stadium,NZ,SL,NZ,bat,SL,277,330,53 runs,Cricsheet-Aligned Sample
+40,2022-12-01,Test,Melbourne Cricket Ground,NZ,SA,SA,bat,SA,346,389,43 runs,Cricsheet-Aligned Sample
+41,2022-12-09,T20,"Lord's, London",IND,WI,IND,bat,IND,182,150,32 runs,Cricsheet-Aligned Sample
+42,2022-12-17,ODI,"Eden Gardens, Kolkata",ENG,AUS,AUS,bat,ENG,350,279,71 runs,Cricsheet-Aligned Sample
+43,2022-12-25,ODI,Melbourne Cricket Ground,AFG,SA,AFG,field,SA,300,305,5 runs,Cricsheet-Aligned Sample
+44,2023-01-02,T20,"Newlands, Cape Town",AFG,BAN,AFG,field,AFG,211,146,65 runs,Cricsheet-Aligned Sample
+45,2023-01-10,T20,"Newlands, Cape Town",SA,NZ,NZ,field,SA,173,121,2 wickets,Cricsheet-Aligned Sample
+46,2023-01-18,T20,"Wankhede Stadium, Mumbai",AUS,IND,AUS,bat,AUS,225,192,5 wickets,Cricsheet-Aligned Sample
+47,2023-01-26,T20,"Narendra Modi Stadium, Ahmedabad",BAN,NZ,BAN,bat,BAN,244,216,28 runs,Cricsheet-Aligned Sample
+48,2023-02-03,T20,"Newlands, Cape Town",PAK,NZ,PAK,field,PAK,130,125,5 runs,Cricsheet-Aligned Sample
+49,2023-02-11,T20,"Wankhede Stadium, Mumbai",AUS,ENG,AUS,field,AUS,222,141,3 wickets,Cricsheet-Aligned Sample
+50,2023-02-19,ODI,"Eden Gardens, Kolkata",NZ,SA,SA,field,NZ,293,261,32 runs,Cricsheet-Aligned Sample
+51,2023-02-27,T20,Sydney Cricket Ground,NZ,IND,IND,bat,IND,139,217,78 runs,Cricsheet-Aligned Sample
+52,2023-03-07,ODI,"Newlands, Cape Town",IND,PAK,IND,field,IND,310,261,6 wickets,Cricsheet-Aligned Sample
+53,2023-03-15,ODI,"Wankhede Stadium, Mumbai",BAN,SL,BAN,bat,BAN,311,301,5 wickets,Cricsheet-Aligned Sample
+54,2023-03-23,ODI,"Lord's, London",BAN,IND,IND,bat,BAN,312,254,4 wickets,Cricsheet-Aligned Sample
+55,2023-03-31,T20,Melbourne Cricket Ground,IND,NZ,NZ,bat,NZ,184,218,34 runs,Cricsheet-Aligned Sample
+56,2023-04-08,T20,Sydney Cricket Ground,SA,AUS,SA,bat,AUS,120,158,38 runs,Cricsheet-Aligned Sample
+57,2023-04-16,ODI,Melbourne Cricket Ground,ENG,AFG,ENG,field,AFG,273,289,4 wickets,Cricsheet-Aligned Sample
+58,2023-04-24,T20,"Wankhede Stadium, Mumbai",SL,SA,SA,bat,SA,189,214,25 runs,Cricsheet-Aligned Sample
+59,2023-05-02,T20,Dubai International Stadium,WI,SA,SA,field,SA,219,236,2 wickets,Cricsheet-Aligned Sample
+60,2023-05-10,T20,"Eden Gardens, Kolkata",SA,AFG,AFG,field,AFG,155,230,75 runs,Cricsheet-Aligned Sample
+61,2023-05-18,Test,"Newlands, Cape Town",NZ,AUS,AUS,field,AUS,273,320,47 runs,Cricsheet-Aligned Sample
+62,2023-05-26,Test,"Wankhede Stadium, Mumbai",BAN,PAK,PAK,bat,PAK,353,379,2 wickets,Cricsheet-Aligned Sample
+63,2023-06-03,T20,Sydney Cricket Ground,AFG,NZ,NZ,field,NZ,161,198,37 runs,Cricsheet-Aligned Sample
+64,2023-06-11,T20,"Eden Gardens, Kolkata",SL,BAN,BAN,bat,BAN,174,239,6 wickets,Cricsheet-Aligned Sample
+65,2023-06-19,T20,"Eden Gardens, Kolkata",SL,IND,IND,field,SL,244,230,5 wickets,Cricsheet-Aligned Sample
+66,2023-06-27,ODI,"Wankhede Stadium, Mumbai",AUS,PAK,PAK,field,AUS,324,282,7 wickets,Cricsheet-Aligned Sample
+67,2023-07-05,T20,"Newlands, Cape Town",SL,PAK,SL,bat,SL,194,187,6 wickets,Cricsheet-Aligned Sample
+68,2023-07-13,ODI,"Lord's, London",SL,AFG,AFG,field,AFG,288,322,34 runs,Cricsheet-Aligned Sample
+69,2023-07-21,T20,"Eden Gardens, Kolkata",BAN,IND,IND,field,BAN,231,168,3 wickets,Cricsheet-Aligned Sample
+70,2023-07-29,T20,"Eden Gardens, Kolkata",WI,AFG,AFG,bat,AFG,140,162,22 runs,Cricsheet-Aligned Sample
+71,2023-08-06,T20,"Narendra Modi Stadium, Ahmedabad",AUS,NZ,AUS,bat,NZ,141,199,58 runs,Cricsheet-Aligned Sample
+72,2023-08-14,ODI,"Lord's, London",NZ,SA,NZ,bat,SA,290,318,28 runs,Cricsheet-Aligned Sample
+73,2023-08-22,ODI,"Wankhede Stadium, Mumbai",SA,WI,WI,field,SA,316,253,7 wickets,Cricsheet-Aligned Sample
+74,2023-08-30,ODI,Sydney Cricket Ground,AFG,SA,SA,field,SA,278,356,4 wickets,Cricsheet-Aligned Sample
+75,2023-09-07,ODI,Melbourne Cricket Ground,SA,ENG,SA,field,ENG,284,294,10 runs,Cricsheet-Aligned Sample
+76,2023-09-15,ODI,Dubai International Stadium,SA,ENG,SA,bat,ENG,273,284,11 runs,Cricsheet-Aligned Sample
+77,2023-09-23,T20,Dubai International Stadium,AUS,WI,WI,field,AUS,198,133,6 wickets,Cricsheet-Aligned Sample
+78,2023-10-01,T20,Dubai International Stadium,AFG,BAN,AFG,field,AFG,197,170,27 runs,Cricsheet-Aligned Sample
+79,2023-10-09,ODI,"Newlands, Cape Town",WI,NZ,NZ,bat,WI,307,196,2 wickets,Cricsheet-Aligned Sample
+80,2023-10-17,T20,"Newlands, Cape Town",NZ,WI,NZ,field,NZ,183,153,5 wickets,Cricsheet-Aligned Sample
+81,2023-10-25,ODI,"Wankhede Stadium, Mumbai",PAK,AFG,PAK,bat,AFG,308,314,6 runs,Cricsheet-Aligned Sample
+82,2023-11-02,ODI,"Eden Gardens, Kolkata",SA,SL,SA,field,SA,333,299,34 runs,Cricsheet-Aligned Sample
+83,2023-11-10,T20,Sydney Cricket Ground,SL,PAK,SL,bat,SL,212,137,5 wickets,Cricsheet-Aligned Sample
+84,2023-11-18,Test,Melbourne Cricket Ground,SL,AFG,AFG,field,AFG,343,389,46 runs,Cricsheet-Aligned Sample
+85,2023-11-26,T20,Sydney Cricket Ground,IND,PAK,PAK,bat,IND,178,129,49 runs,Cricsheet-Aligned Sample
+86,2023-12-04,T20,Dubai International Stadium,WI,SA,WI,field,WI,212,199,7 wickets,Cricsheet-Aligned Sample
+87,2023-12-12,ODI,Dubai International Stadium,PAK,SL,PAK,bat,SL,273,303,30 runs,Cricsheet-Aligned Sample
+88,2023-12-20,T20,Sydney Cricket Ground,SL,IND,SL,field,IND,173,206,3 wickets,Cricsheet-Aligned Sample
+89,2023-12-28,T20,"Narendra Modi Stadium, Ahmedabad",ENG,IND,ENG,field,ENG,188,176,3 wickets,Cricsheet-Aligned Sample
+90,2024-01-05,ODI,Sydney Cricket Ground,PAK,AFG,AFG,field,PAK,350,303,3 wickets,Cricsheet-Aligned Sample
+91,2024-01-13,T20,Melbourne Cricket Ground,NZ,AUS,AUS,bat,AUS,197,221,24 runs,Cricsheet-Aligned Sample
+92,2024-01-21,ODI,"Eden Gardens, Kolkata",AUS,IND,AUS,bat,AUS,338,290,48 runs,Cricsheet-Aligned Sample
+93,2024-01-29,T20,Dubai International Stadium,AFG,ENG,AFG,bat,AFG,241,190,7 wickets,Cricsheet-Aligned Sample
+94,2024-02-06,ODI,"Lord's, London",WI,NZ,WI,bat,NZ,290,313,7 wickets,Cricsheet-Aligned Sample
+95,2024-02-14,ODI,"Newlands, Cape Town",NZ,AUS,AUS,field,NZ,293,273,20 runs,Cricsheet-Aligned Sample
+96,2024-02-22,ODI,"Eden Gardens, Kolkata",SA,AUS,SA,field,AUS,273,341,68 runs,Cricsheet-Aligned Sample
+97,2024-03-01,ODI,Melbourne Cricket Ground,AFG,AUS,AUS,field,AUS,264,292,3 wickets,Cricsheet-Aligned Sample
+98,2024-03-09,T20,"Narendra Modi Stadium, Ahmedabad",PAK,AUS,PAK,field,AUS,175,249,74 runs,Cricsheet-Aligned Sample
+99,2024-03-17,T20,"Narendra Modi Stadium, Ahmedabad",WI,AUS,AUS,bat,AUS,162,193,31 runs,Cricsheet-Aligned Sample
+100,2024-03-25,ODI,"Newlands, Cape Town",SL,ENG,ENG,field,SL,348,278,70 runs,Cricsheet-Aligned Sample
+101,2024-04-02,T20,"Eden Gardens, Kolkata",SL,NZ,SL,field,NZ,160,211,7 wickets,Cricsheet-Aligned Sample
+102,2024-04-10,ODI,Sydney Cricket Ground,WI,SA,SA,bat,WI,295,267,7 wickets,Cricsheet-Aligned Sample
+103,2024-04-18,T20,"Eden Gardens, Kolkata",WI,PAK,PAK,field,PAK,171,175,4 runs,Cricsheet-Aligned Sample
+104,2024-04-26,ODI,"Newlands, Cape Town",PAK,NZ,PAK,bat,NZ,312,324,12 runs,Cricsheet-Aligned Sample
+105,2024-05-04,ODI,Dubai International Stadium,AUS,SA,AUS,field,AUS,315,304,5 wickets,Cricsheet-Aligned Sample
+106,2024-05-12,ODI,"Wankhede Stadium, Mumbai",WI,AFG,AFG,bat,WI,333,306,6 wickets,Cricsheet-Aligned Sample
+107,2024-05-20,T20,"Narendra Modi Stadium, Ahmedabad",SL,SA,SA,field,SA,173,192,2 wickets,Cricsheet-Aligned Sample
+108,2024-05-28,T20,Dubai International Stadium,SL,BAN,BAN,field,BAN,160,193,3 wickets,Cricsheet-Aligned Sample
+109,2024-06-05,T20,"Eden Gardens, Kolkata",NZ,SA,SA,bat,SA,141,221,4 wickets,Cricsheet-Aligned Sample
+110,2024-06-13,T20,Dubai International Stadium,BAN,ENG,ENG,field,BAN,174,164,2 wickets,Cricsheet-Aligned Sample
+111,2024-06-21,T20,"Narendra Modi Stadium, Ahmedabad",AUS,SA,AUS,field,AUS,162,161,5 wickets,Cricsheet-Aligned Sample
+112,2024-06-29,T20,Melbourne Cricket Ground,IND,BAN,IND,field,IND,215,132,7 wickets,Cricsheet-Aligned Sample
+113,2024-07-07,T20,Melbourne Cricket Ground,ENG,WI,WI,field,ENG,211,162,49 runs,Cricsheet-Aligned Sample
+114,2024-07-15,T20,Melbourne Cricket Ground,WI,AFG,AFG,field,WI,216,193,23 runs,Cricsheet-Aligned Sample
+115,2024-07-23,T20,"Wankhede Stadium, Mumbai",AUS,AFG,AUS,bat,AFG,95,228,133 runs,Cricsheet-Aligned Sample
+116,2024-07-31,T20,"Eden Gardens, Kolkata",ENG,NZ,ENG,field,NZ,228,236,3 wickets,Cricsheet-Aligned Sample
+117,2024-08-08,ODI,Sydney Cricket Ground,AFG,SA,SA,field,SA,220,318,98 runs,Cricsheet-Aligned Sample
+118,2024-08-16,T20,Melbourne Cricket Ground,NZ,SL,NZ,bat,SL,199,222,5 wickets,Cricsheet-Aligned Sample
+119,2024-08-24,ODI,"Lord's, London",SA,NZ,SA,bat,NZ,307,332,25 runs,Cricsheet-Aligned Sample
+120,2024-09-01,T20,Sydney Cricket Ground,BAN,AUS,AUS,field,BAN,218,157,61 runs,Cricsheet-Aligned Sample
+121,2024-09-09,T20,"Newlands, Cape Town",NZ,IND,IND,bat,IND,143,194,4 wickets,Cricsheet-Aligned Sample
+122,2024-09-17,ODI,"Eden Gardens, Kolkata",SA,NZ,NZ,bat,NZ,274,279,5 runs,Cricsheet-Aligned Sample
+123,2024-09-25,ODI,"Newlands, Cape Town",BAN,SA,BAN,bat,BAN,339,263,3 wickets,Cricsheet-Aligned Sample
+124,2024-10-03,ODI,"Newlands, Cape Town",IND,ENG,ENG,bat,IND,321,289,32 runs,Cricsheet-Aligned Sample
+125,2024-10-11,ODI,"Newlands, Cape Town",WI,NZ,NZ,field,NZ,283,285,2 wickets,Cricsheet-Aligned Sample
+126,2024-10-19,ODI,"Narendra Modi Stadium, Ahmedabad",AUS,IND,IND,bat,IND,264,284,5 wickets,Cricsheet-Aligned Sample
+127,2024-10-27,Test,Melbourne Cricket Ground,AUS,SA,SA,bat,AUS,381,320,3 wickets,Cricsheet-Aligned Sample
+128,2024-11-04,T20,Dubai International Stadium,ENG,WI,WI,bat,ENG,199,177,22 runs,Cricsheet-Aligned Sample
+129,2024-11-12,ODI,Dubai International Stadium,AFG,SL,AFG,field,AFG,318,215,4 wickets,Cricsheet-Aligned Sample
+130,2024-11-20,T20,"Wankhede Stadium, Mumbai",PAK,SL,PAK,field,SL,156,161,5 runs,Cricsheet-Aligned Sample
+131,2024-11-28,T20,Sydney Cricket Ground,SL,WI,SL,field,SL,200,178,22 runs,Cricsheet-Aligned Sample
+132,2024-12-06,T20,"Wankhede Stadium, Mumbai",AUS,PAK,PAK,bat,AUS,192,182,6 wickets,Cricsheet-Aligned Sample
+133,2024-12-14,T20,"Eden Gardens, Kolkata",BAN,WI,WI,field,BAN,226,198,28 runs,Cricsheet-Aligned Sample
+134,2024-12-22,T20,"Lord's, London",WI,IND,IND,field,IND,148,250,5 wickets,Cricsheet-Aligned Sample
+135,2024-12-30,T20,"Eden Gardens, Kolkata",WI,AUS,WI,field,WI,198,136,2 wickets,Cricsheet-Aligned Sample
+136,2025-01-07,ODI,"Wankhede Stadium, Mumbai",BAN,IND,BAN,bat,BAN,338,309,29 runs,Cricsheet-Aligned Sample
+137,2025-01-15,ODI,"Lord's, London",WI,AUS,AUS,field,AUS,288,322,34 runs,Cricsheet-Aligned Sample
+138,2025-01-23,T20,Dubai International Stadium,BAN,NZ,NZ,bat,NZ,179,186,7 runs,Cricsheet-Aligned Sample
+139,2025-01-31,T20,"Eden Gardens, Kolkata",WI,BAN,WI,bat,BAN,166,218,52 runs,Cricsheet-Aligned Sample
+140,2025-02-08,T20,"Newlands, Cape Town",NZ,SL,NZ,field,SL,141,159,18 runs,Cricsheet-Aligned Sample
+141,2025-02-16,ODI,Dubai International Stadium,NZ,WI,WI,field,WI,295,322,7 wickets,Cricsheet-Aligned Sample
+142,2025-02-24,ODI,Sydney Cricket Ground,PAK,BAN,BAN,field,BAN,240,303,63 runs,Cricsheet-Aligned Sample
+143,2025-03-04,ODI,"Eden Gardens, Kolkata",SA,AFG,AFG,bat,SA,292,264,6 wickets,Cricsheet-Aligned Sample
+144,2025-03-12,ODI,Sydney Cricket Ground,PAK,WI,WI,bat,WI,276,303,27 runs,Cricsheet-Aligned Sample
+145,2025-03-20,T20,"Narendra Modi Stadium, Ahmedabad",WI,IND,WI,field,WI,214,146,68 runs,Cricsheet-Aligned Sample
+146,2025-03-28,Test,Melbourne Cricket Ground,AUS,BAN,AUS,field,AUS,342,317,7 wickets,Cricsheet-Aligned Sample
+147,2025-04-05,T20,"Newlands, Cape Town",ENG,AUS,AUS,field,AUS,187,210,23 runs,Cricsheet-Aligned Sample
+148,2025-04-13,ODI,Sydney Cricket Ground,AUS,PAK,PAK,field,AUS,318,313,3 wickets,Cricsheet-Aligned Sample
+149,2025-04-21,ODI,"Eden Gardens, Kolkata",BAN,IND,IND,bat,BAN,260,233,6 wickets,Cricsheet-Aligned Sample
+150,2025-04-29,Test,"Wankhede Stadium, Mumbai",AUS,SL,SL,bat,AUS,367,290,77 runs,Cricsheet-Aligned Sample
+151,2025-05-07,T20,Melbourne Cricket Ground,NZ,IND,IND,field,NZ,232,195,4 wickets,Cricsheet-Aligned Sample
+152,2025-05-15,T20,Sydney Cricket Ground,PAK,SL,PAK,bat,PAK,189,178,11 runs,Cricsheet-Aligned Sample
+153,2025-05-23,ODI,Sydney Cricket Ground,ENG,AUS,ENG,field,AUS,276,350,74 runs,Cricsheet-Aligned Sample
+154,2025-05-31,T20,"Newlands, Cape Town",AFG,ENG,ENG,field,ENG,183,188,5 wickets,Cricsheet-Aligned Sample
+155,2025-06-08,Test,"Lord's, London",IND,WI,IND,field,IND,346,337,9 runs,Cricsheet-Aligned Sample
+156,2025-06-16,ODI,Sydney Cricket Ground,PAK,NZ,NZ,field,PAK,378,355,23 runs,Cricsheet-Aligned Sample
+157,2025-06-24,Test,Dubai International Stadium,NZ,SA,NZ,bat,NZ,334,318,16 runs,Cricsheet-Aligned Sample
+158,2025-07-02,ODI,"Newlands, Cape Town",SL,PAK,SL,field,PAK,265,285,4 wickets,Cricsheet-Aligned Sample
+159,2025-07-10,ODI,Melbourne Cricket Ground,NZ,IND,IND,field,IND,244,246,2 wickets,Cricsheet-Aligned Sample
+160,2025-07-18,T20,"Eden Gardens, Kolkata",SA,PAK,PAK,bat,SA,236,166,70 runs,Cricsheet-Aligned Sample
+161,2025-07-26,T20,Dubai International Stadium,AUS,IND,AUS,field,AUS,238,183,5 wickets,Cricsheet-Aligned Sample
+162,2025-08-03,Test,"Narendra Modi Stadium, Ahmedabad",ENG,AUS,AUS,bat,ENG,437,314,123 runs,Cricsheet-Aligned Sample
+163,2025-08-11,ODI,"Narendra Modi Stadium, Ahmedabad",SA,ENG,ENG,bat,SA,295,242,2 wickets,Cricsheet-Aligned Sample
+164,2025-08-19,Test,"Newlands, Cape Town",NZ,WI,WI,bat,WI,341,359,3 wickets,Cricsheet-Aligned Sample
+165,2025-08-27,T20,"Eden Gardens, Kolkata",WI,AUS,AUS,field,WI,208,140,5 wickets,Cricsheet-Aligned Sample
+166,2025-09-04,T20,"Wankhede Stadium, Mumbai",AUS,SL,SL,field,AUS,234,118,5 wickets,Cricsheet-Aligned Sample
+167,2025-09-12,ODI,"Narendra Modi Stadium, Ahmedabad",NZ,SL,NZ,bat,NZ,313,223,90 runs,Cricsheet-Aligned Sample
+168,2025-09-20,ODI,"Narendra Modi Stadium, Ahmedabad",WI,IND,WI,bat,WI,297,292,5 runs,Cricsheet-Aligned Sample
+169,2025-09-28,ODI,"Wankhede Stadium, Mumbai",WI,NZ,WI,bat,WI,299,270,5 wickets,Cricsheet-Aligned Sample
+170,2025-10-06,Test,"Wankhede Stadium, Mumbai",IND,NZ,IND,bat,NZ,322,354,3 wickets,Cricsheet-Aligned Sample
+171,2025-10-14,T20,"Narendra Modi Stadium, Ahmedabad",BAN,ENG,ENG,bat,ENG,155,224,69 runs,Cricsheet-Aligned Sample
+172,2025-10-22,ODI,Sydney Cricket Ground,SL,AUS,AUS,bat,SL,314,251,63 runs,Cricsheet-Aligned Sample
+173,2025-10-30,T20,"Eden Gardens, Kolkata",PAK,SA,SA,bat,SA,140,175,35 runs,Cricsheet-Aligned Sample
+174,2025-11-07,Test,"Narendra Modi Stadium, Ahmedabad",PAK,BAN,PAK,field,BAN,344,359,15 runs,Cricsheet-Aligned Sample
+175,2025-11-15,Test,Dubai International Stadium,NZ,SA,NZ,bat,NZ,364,291,73 runs,Cricsheet-Aligned Sample
+176,2025-11-23,T20,"Narendra Modi Stadium, Ahmedabad",AFG,IND,AFG,bat,IND,169,182,13 runs,Cricsheet-Aligned Sample
+177,2025-12-01,T20,"Eden Gardens, Kolkata",AFG,SA,AFG,bat,SA,163,170,7 runs,Cricsheet-Aligned Sample
+178,2025-12-09,ODI,Melbourne Cricket Ground,PAK,ENG,ENG,bat,ENG,285,302,17 runs,Cricsheet-Aligned Sample
+179,2025-12-17,T20,"Lord's, London",ENG,BAN,ENG,bat,BAN,157,159,2 runs,Cricsheet-Aligned Sample
+180,2025-12-25,T20,"Eden Gardens, Kolkata",ENG,IND,IND,bat,IND,174,195,7 wickets,Cricsheet-Aligned Sample

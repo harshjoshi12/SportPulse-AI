@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Insights &amp; Rankings | SportPulse AI</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/dashboard.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <div class="app-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-icon">SP</div>
+        <div class="brand-text"><h2>SportPulse AI</h2><span>Cricket Analytics</span></div>
+      </div>
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="dashboard.html" class="nav-link">Dashboard</a>
+        <a href="players.html" class="nav-link">Player Analytics</a>
+        <a href="comparison.html" class="nav-link">Player Comparison</a>
+        <a href="predictions.html" class="nav-link">ML Predictions</a>
+        <a href="teams.html" class="nav-link">Team Analytics</a>
+        <a href="insights.html" class="nav-link active">AI Insights</a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <div class="page-header">
+        <div>
+          <h1>AI Sports Insights &amp; Role Rankings</h1>
+          <p>Automated statistical intelligence and weighted role-specific player rankings</p>
+        </div>
+        <button class="mobile-toggle" id="mobileToggle">Menu</button>
+      </div>
+
+      <section class="kpi-grid" id="insightsGrid">
+        <div class="loading-state">Generating statistical insights...</div>
+      </section>
+
+      <section class="card">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem; margin-bottom:1rem;">
+          <h3 class="card-title" style="margin-bottom:0;">Weighted Player Rankings</h3>
+          <select id="rankRoleFilter">
+            <option value="All">All Roles</option>
+            <option value="Batsman">Batsmen</option>
+            <option value="Bowler">Bowlers</option>
+            <option value="All-Rounder">All-Rounders</option>
+            <option value="Wicketkeeper">Wicketkeepers</option>
+          </select>
+        </div>
+        <div class="table-wrapper">
+          <table>
+            <thead><tr><th>Rank</th><th>Player</th><th>Team</th><th>Role</th><th>Bat Avg</th><th>SR</th><th>Wkts</th><th>Cluster</th><th>Score</th></tr></thead>
+            <tbody id="rankingsBody"><tr><td colspan="9" class="loading-state">Loading rankings...</td></tr></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/app.js"></script>
+  <script src="js/insights.js"></script>
+</body>
+</html>

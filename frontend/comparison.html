@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Player Comparison | SportPulse AI</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/dashboard.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.6/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <div class="app-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-icon">SP</div>
+        <div class="brand-text"><h2>SportPulse AI</h2><span>Cricket Analytics</span></div>
+      </div>
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="dashboard.html" class="nav-link">Dashboard</a>
+        <a href="players.html" class="nav-link">Player Analytics</a>
+        <a href="comparison.html" class="nav-link active">Player Comparison</a>
+        <a href="predictions.html" class="nav-link">ML Predictions</a>
+        <a href="teams.html" class="nav-link">Team Analytics</a>
+        <a href="insights.html" class="nav-link">AI Insights</a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <div class="page-header">
+        <div>
+          <h1>Player Comparison</h1>
+          <p>Head-to-head statistical comparison with interactive bar and radar charts</p>
+        </div>
+        <button class="mobile-toggle" id="mobileToggle">Menu</button>
+      </div>
+
+      <div class="card" style="margin-bottom: 1.5rem;">
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="player1Select">Player 1</label>
+            <select id="player1Select"></select>
+          </div>
+          <div class="form-group">
+            <label for="player2Select">Player 2</label>
+            <select id="player2Select"></select>
+          </div>
+          <div class="form-group" style="justify-content: flex-end;">
+            <button class="btn btn-primary" id="compareBtn">Compare Players</button>
+          </div>
+        </div>
+        <div id="compareError" class="error-state" style="display: none;"></div>
+      </div>
+
+      <div class="charts-grid">
+        <div class="card">
+          <h3 class="card-title">Key Metrics Comparison</h3>
+          <div class="chart-container"><canvas id="compareBarChart"></canvas></div>
+        </div>
+        <div class="card">
+          <h3 class="card-title">Multi-Dimensional Radar Profile</h3>
+          <div class="chart-container"><canvas id="compareRadarChart"></canvas></div>
+        </div>
+      </div>
+
+      <div class="card" id="compareTableCard" style="display: none;">
+        <h3 class="card-title">Side-by-Side Breakdown</h3>
+        <div class="table-wrapper">
+          <table>
+            <thead><tr><th>Metric</th><th id="p1Header">Player 1</th><th id="p2Header">Player 2</th></tr></thead>
+            <tbody id="compareTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/app.js"></script>
+  <script src="js/comparison.js"></script>
+</body>
+</html>
